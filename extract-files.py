@@ -21,12 +21,12 @@ from extract_utils.main import (
 namespace_imports = [
     'device/motorola/sm6375-common',
     'hardware/motorola',
-    'hardware/qcom-caf/sm8350',
-    'hardware/qcom-caf/wlan',
+    'hardware/qcom/display',
+    'hardware/qcom/wlan/qcwcn',
+    'vendor/qcom/opensource/audio-hal/primary-hal',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/dataservices',
-    'vendor/qcom/opensource/display',
 ]
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
