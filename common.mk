@@ -296,7 +296,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/motorola \
     hardware/qcom/display \
     hardware/qcom/wlan/qcwcn \
-    vendor/qcom/opensource/data-ipa-cfg-mgr-legacy
+    vendor/qcom/opensource/data-ipa-cfg-mgr
 
 # Telephony
 $(call soong_config_set,rmnetctl,old_rmnet_data,true)
