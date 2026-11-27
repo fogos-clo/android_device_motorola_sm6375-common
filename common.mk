@@ -262,10 +262,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore.km41.xml
 
-# Power
-PRODUCT_PACKAGES += \
-    libqti-perfd-client
-
 # Properties
 PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
     ro.carrier
@@ -284,7 +280,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/motorola \
     hardware/qcom/display \
     hardware/qcom/wlan/qcwcn \
-    vendor/qcom/common/vendor/perf \
     vendor/qcom/opensource/data-ipa-cfg-mgr-legacy
 
 # Telephony

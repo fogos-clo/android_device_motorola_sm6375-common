@@ -214,9 +214,6 @@ ro.incremental.enable=true
 # Game FrameRate
 debug.graphics.game_default_frame_rate.disabled=true
 
-# Perf
-ro.vendor.extension_library=libqti-perfd-client.so
-
 # QSPM
 ro.vendor.qspm.enable=true
 
