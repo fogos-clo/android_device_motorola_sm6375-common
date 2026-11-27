@@ -126,6 +126,10 @@ PRODUCT_PROPERTY_OVERRIDES := $(filter-out \
     vendor.display.disable_hw_recovery_dump=% \
     debug.sf.enable_gl_backpressure=% \
     debug.sf.predict_hwc_composition_strategy=% \
+    debug.sf.high_fps_late_app_phase_offset_ns=% \
+    debug.sf.high_fps_late_sf_phase_offset_ns=% \
+    debug.sf.high_fps_early_phase_offset_ns=% \
+    debug.sf.high_fps_early_gl_phase_offset_ns=% \
     vendor.display.enable_rounded_corner=%, \
     $(PRODUCT_PROPERTY_OVERRIDES))
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES := $(filter-out \
