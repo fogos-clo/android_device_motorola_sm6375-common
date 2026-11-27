@@ -295,6 +295,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/qcom/opensource/data-ipa-cfg-mgr-legacy
 
 # Telephony
+$(call soong_config_set,rmnetctl,old_rmnet_data,true)
+
 PRODUCT_PACKAGES += \
     MotoExtTelephony \
     qcrilNrDb_vendor
