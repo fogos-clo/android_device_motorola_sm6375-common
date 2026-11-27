@@ -63,8 +63,8 @@ $(call soong_config_set,tinycompress,loop_compress_read,true)
 PRODUCT_PACKAGES += \
     android.hardware.audio@6.0-impl \
     android.hardware.audio.effect@6.0-impl \
-    android.hardware.audio.service \
-    android.hardware.bluetooth.audio-impl \
+    android.hardware.audio.service.sm6375 \
+    android.hardware.bluetooth.audio-impl.sm6375 \
     android.hardware.soundtrigger@2.3-impl \
     audioadsprpcd \
     audio.bluetooth.default \
@@ -103,8 +103,8 @@ BOARD_SHIPPING_API_LEVEL := 30
 
 # Boot control
 PRODUCT_PACKAGES += \
-    android.hardware.boot-service.qti \
-    android.hardware.boot-service.qti.recovery
+    android.hardware.boot-service.qti.sm6375 \
+    android.hardware.boot-service.qti.sm6375.recovery
 
 # Camera
 PRODUCT_PACKAGES += \
