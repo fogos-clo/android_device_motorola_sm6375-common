@@ -50,7 +50,7 @@ KERNEL_LLVM_SUPPORT := true
 KERNEL_FULL_LLVM := true
 TARGET_KERNEL_SOURCE := kernel/motorola/sm6375
 KERNEL_DEFCONFIG := vendor/holi-qgki_defconfig
-KERNEL_FRAGMENT_CONFIG := arch/arm64/configs/vendor/ext_config/lineage_moto-holi.config
+KERNEL_FRAGMENT_CONFIG := vendor/ext_config/lineage_moto-holi.config
 KERNEL_MODULES_INSTALL := dlkm
 KERNEL_MODULES_OUT := $(PRODUCT_OUT)/$(KERNEL_MODULES_INSTALL)/lib/modules
 
