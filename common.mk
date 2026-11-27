@@ -117,6 +117,18 @@ PRODUCT_COPY_FILES += \
 
 # Display
 $(call inherit-product-if-exists, hardware/qcom/display/config/display-product.mk)
+PRODUCT_PROPERTY_OVERRIDES := $(filter-out \
+    persist.sys.sf.color_mode=% \
+    vendor.display.enable_async_powermode=% \
+    vendor.display.disable_hw_recovery_dump=% \
+    debug.sf.enable_gl_backpressure=% \
+    debug.sf.predict_hwc_composition_strategy=% \
+    vendor.display.enable_rounded_corner=%, \
+    $(PRODUCT_PROPERTY_OVERRIDES))
+PRODUCT_DEFAULT_PROPERTY_OVERRIDES := $(filter-out \
+    ro.surface_flinger.max_frame_buffer_acquired_buffers=% \
+    ro.surface_flinger.has_wide_color_display=%, \
+    $(PRODUCT_DEFAULT_PROPERTY_OVERRIDES))
 include vendor/qcom/opensource/commonsys-intf/display/config/display-interfaces-product.mk
 include vendor/qcom/opensource/commonsys-intf/display/config/display-product-system.mk
 include vendor/qcom/opensource/commonsys/display/config/display-product-commonsys.mk
