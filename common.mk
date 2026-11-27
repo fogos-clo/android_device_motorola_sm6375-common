@@ -276,7 +276,6 @@ PRODUCT_PACKAGES += \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH) \
     hardware/motorola \
     hardware/qcom/display \
     hardware/qcom/wlan/qcwcn \

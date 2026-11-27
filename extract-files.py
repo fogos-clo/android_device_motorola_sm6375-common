@@ -19,7 +19,6 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/motorola/sm6375-common',
     'hardware/motorola',
     'hardware/qcom/wlan/qcwcn',
 ]
