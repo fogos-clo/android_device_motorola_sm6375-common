@@ -116,7 +116,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.device_id_attestation.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.device_id_attestation.xml
 
 # Display
-$(call inherit-product-if-exists, hardware/qcom/display/config/display-product.mk)
+-include hardware/qcom/display/config/display-product.mk
 PRODUCT_PROPERTY_OVERRIDES := $(filter-out \
     persist.sys.sf.color_mode=% \
     vendor.display.enable_async_powermode=% \
