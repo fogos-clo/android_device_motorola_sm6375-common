@@ -1,0 +1,2 @@
+# SystemUI LeAudio property checks
+get_prop(platform_app, bluetooth_lea_prop)
