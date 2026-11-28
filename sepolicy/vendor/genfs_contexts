@@ -8,3 +8,20 @@ genfscon sysfs /devices/platform/soc/5c1b000.qcom,cci0/5c1b000.qcom,cci0:qcom,ca
 genfscon sysfs /devices/platform/soc/5c1b000.qcom,cci0/5c1b000.qcom,cci0:qcom,camera-flash@2/torch_brightness          u:object_r:sysfs_torch:s0
 # Charge Bypass Control
 genfscon sysfs /module/qpnp_adaptive_charge/parameters u:object_r:vendor_sysfs_battery_supply:s0
+
+# Audio codec misc wakeup nodes (system_suspend)
+genfscon sysfs /devices/virtual/misc/msm_aac u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_alac u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_amrnb u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_amrwb u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_amrwbplus u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_ape u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_evrc u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_g711alaw u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_g711mlaw u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_hweffects u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_mp3 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_multi_aac u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_qcelp u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_wma u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/misc/msm_wmapro u:object_r:sysfs_wakeup:s0
