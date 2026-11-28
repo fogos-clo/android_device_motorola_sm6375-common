@@ -153,6 +153,9 @@ include vendor/aospa/sepolicy/libion/sepolicy.mk
 include hardware/motorola/sepolicy/qti/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
 
+# PowerHAL
+TARGET_USES_INTERACTION_BOOST := true
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
 
